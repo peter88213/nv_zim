@@ -1,12 +1,10 @@
-[![Download the latest release](docs/img/download-button.png)](https://github.com/peter88213/nv_zim/raw/main/dist/nv_zim_v$Version.pyz)
-[![Changelog](docs/img/changelog-button.png)](docs/changelog.md)
-[![News/Feedback](docs/img/news-button.png)](https://github.com/peter88213/novelibre/discussions)
-[![Online help](docs/img/help-button.png)](https://peter88213.github.io/nvhelp-en/nv_zim/)
+[Home](https://peter88213.github.io/novelibre-en/) > nv_zim plugin
+
+---
 
 
-# nv_zim
 
-The [novelibre](https://github.com/peter88213/novelibre/) Python program helps authors organize novels.
+The [novelibre](https://peter88213.github.io/novelibre-en/) Python program helps authors organize novels.
 Although it can take up characters, locations, and items in order to trace their occurrence in the story,
 *novelibre* is not meant as a tool for extensive world building. 
 For describing, grouping, and organizing the people, places, and things in your story world, a wiki is much better.
@@ -29,7 +27,7 @@ For describing, grouping, and organizing the people, places, and things in your 
 
 ## Requirements
 
-- [novelibre](https://github.com/peter88213/novelibre/) version $ApiVersion+
+- [novelibre](https://peter88213.github.io/novelibre-en/) version $ApiVersion+
 - [Zim Desktop Wiki](https://zim-wiki.org/)
 
   Under **Linux**, you can use the latest Zim version available for your distribution.
@@ -53,7 +51,8 @@ Download the latest release [nv_zim_v$Version.pyz](https://github.com/peter88213
 - Launch *nv_zim_v$Version.pyz* by double-clicking (Windows desktop),
 - or execute `python nv_zim_v$Version.pyz` (Windows), resp. `python3 nv_zim_v$Version.pyz` (Linux) on the command line.
 
-> [!IMPORTANT]
+> **Important**
+>
 > Many web browsers recognize the download as an executable file and offer to open it immediately. 
 > This starts the installation under Windows.
 > 
