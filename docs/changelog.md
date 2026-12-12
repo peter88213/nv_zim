@@ -1,4 +1,4 @@
-[Home](https://peter88213.github.io/novelibre-en/) > [nv_zim plugin](../) > Changelog
+[Project home page](../) > Changelog
 
 ------------------------------------------------------------------------
 
@@ -11,6 +11,7 @@ Improved handling of links when using multiple operating systems
 - Storing abreviated links (using the "~" shortcut for the home directory).
 
 API: 5.67
+
 Based on novelibre 5.67.3
 
 
@@ -19,6 +20,7 @@ Based on novelibre 5.67.3
 - The pop-up dialogs are now always-on-top and non-resizable.
 
 API: 5.63
+
 Based on novelibre 5.65.1
 
 
@@ -30,6 +32,7 @@ Based on novelibre 5.65.1
 - Refactored the code.
 
 API: 5.63
+
 Based on novelibre 5.63.2
 
 
@@ -39,6 +42,7 @@ Based on novelibre 5.63.2
   - Deleting page links via `Shift`-mousecklick.
 
 API: 5.44
+
 Based on novelibre 5.60.0
 
 
@@ -47,6 +51,7 @@ Based on novelibre 5.60.0
 - Fixed a bug where broken direct links aren't substituted with relative links.
 
 API: 5.44
+
 Based on novelibre 5.59.0
 
 
@@ -55,6 +60,7 @@ Based on novelibre 5.59.0
 - Refactored, adding platform settings.
 
 API: 5.44
+
 Based on novelibre 5.53.4
 
 
@@ -64,6 +70,7 @@ Based on novelibre 5.53.4
 - Refactored Plugin._add_buttons()
 
 API: 5.44
+
 Based on novelibre 5.44.3
 
 
@@ -72,6 +79,7 @@ Based on novelibre 5.44.3
 - Under Linux, the *idle3* package is no longer needed for displaying tooltips.
 
 API: 5.35
+
 Based on novelibre 5.35.1
 
 
@@ -87,6 +95,7 @@ Based on novelibre 5.35.1
 
 
 API: 5.34
+
 Based on novelibre 5.34.1
 
 
@@ -98,6 +107,7 @@ Based on novelibre 5.34.1
 removes the link after confirmation.
 
 API: 5.34
+
 Based on novelibre 5.34.1
 
 
@@ -106,6 +116,7 @@ Based on novelibre 5.34.1
 - When creating a character page, use the custom field names. Closes #7.
 
 API: 5.34
+
 Based on novelibre 5.34.1
 
 
@@ -114,6 +125,7 @@ Based on novelibre 5.34.1
 - Re-enabling the creation of new wiki pages when the project is locked.
 
 API: 5.17
+
 Based on novelibre 5.29.8 (5.30.0)
 
 
@@ -123,6 +135,7 @@ Based on novelibre 5.29.8 (5.30.0)
 - No longer creating new wiki page links when the project is locked.
 
 API: 5.17
+
 Based on novelibre 5.29.8
 
 
@@ -133,6 +146,7 @@ Based on novelibre 5.29.8
 - Reformatted the code according to PEP-8.
 
 API: 5.17
+
 Based on novelibre 5.29.3
 
 
@@ -141,6 +155,7 @@ Based on novelibre 5.29.3
 - Refactored the code for better maintainability.
 
 API: 5.17
+
 Based on novelibre 5.26.4
 
 
@@ -150,6 +165,7 @@ Based on novelibre 5.26.4
 is locked.
 
 API: 5.17
+
 Based on novelibre 5.25.2
 
 
@@ -158,6 +174,7 @@ Based on novelibre 5.25.2
 - "Open project wiki" now reopens the last active page.
 
 API: 5.17
+
 Based on novelibre 5.19.0
 
 
@@ -166,6 +183,7 @@ Based on novelibre 5.19.0
 - Updated the messaging.
 
 API: 5.17
+
 Based on novelibre 5.17.0
 
 
@@ -174,6 +192,7 @@ Based on novelibre 5.17.0
 - No longer asking for page creation if wiki creation is cancelled.
 
 API: 5.0
+
 Based on novelibre 5.16.0
 
 
@@ -183,6 +202,7 @@ Based on novelibre 5.16.0
 - Added a Linux Zim installation path to the list of default paths.
 
 API: 5.0
+
 Based on novelibre 5.12.3
 
 
@@ -193,4 +213,5 @@ Based on novelibre 5.12.3
 - Adding a special opener for Zim pages to the novelibre link processor.
 
 API: 5.0
+
 Based on novelibre 5.0.28
