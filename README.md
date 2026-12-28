@@ -35,7 +35,7 @@ For describing, grouping, and organizing the people, places, and things in your 
   For **Windows**, I strongly recommend the most recent 32-bit Zim version **0.69.1**, 
   which is fast and proven. 
   The Windows installer for this release is no longer available from the official download site, 
-  but can be found [on the former maintainer's web site](https://zim.glump.net/windows/). 
+  but can be found [on the former maintainer's website](https://zim.glump.net/windows/). 
   
   The reason for my recommendation is that the current Zim version for Windows has an 
   [issue](https://github.com/zim-desktop-wiki/zim-desktop-wiki/issues/2759) that directly affects
